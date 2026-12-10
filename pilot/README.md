@@ -1,0 +1,1 @@
+Independent evidence aggregation pilot, not integrated with recovered source. Run `cd pilot && python -m unittest -v`. Six tests passed locally on December 10, 2026. No detector, video decoding, H200 execution, or release approval. Preserve original source and reconcile before integration.
